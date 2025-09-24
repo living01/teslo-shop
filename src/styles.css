@@ -1,1 +1,41 @@
 /* You can add global styles to this file, and also import other style files */
+/*@import "./assets/fonts/Montserrat/montserrat-alternates-medium.ttf";*/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@500&display=swap');
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui" {
+  themes: light --default, dark --prefersdark, night;
+};
+
+
+@theme {
+  --font-montserrat: "Montserrat", "sans-serif";
+  --animate-fadeIn: fadeIn 0.3s ease-in-out;
+
+  @keyframes fadeIn{
+    0%{
+      opacity: 0;
+    }
+    100%{
+      opacity: 1;
+    }
+  }
+}
+
+/*
+@font-face {
+  font-family: 'Montserrat';
+  src: url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@500&display=swap"')format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}*/
+/*
+.font-montserrat {
+  @apply font-sans;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+*/
